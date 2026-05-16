@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 
-import 'screens/cursos_y_certificaciones_screen.dart';
-import 'screens/datos_personales_screen.dart';
-import 'screens/experiencia_laboral_screen.dart';
-import 'screens/formacion_academica_screen.dart';
-import 'screens/habilidades_screen.dart';
-import 'screens/proyectos_destacados_screen.dart';
+import 'package:miweb_santi_anzures/screens/cursos_y_certificaciones_screen.dart';
+import 'package:miweb_santi_anzures/screens/datos_personales_screen.dart';
+import 'package:miweb_santi_anzures/screens/experiencia_laboral_screen.dart';
+import 'package:miweb_santi_anzures/screens/formacion_academica_screen.dart';
+import 'package:miweb_santi_anzures/screens/habilidades_screen.dart';
+import 'package:miweb_santi_anzures/screens/proyectos_destacados_screen.dart';
 
 void main() {
   runApp(const MyPortfolioApp());
