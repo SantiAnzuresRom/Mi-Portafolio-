@@ -52,7 +52,7 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
 
   final _screens = const [
     DatosPersonalesScreen(),
-    HabilidadesScreen(),
+    SkillsScreen(),
     FormacionAcademicaScreen(),
     ExperienciaLaboralScreen(),
     CursosYCertificacionesScreen(),
